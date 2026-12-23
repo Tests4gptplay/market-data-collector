@@ -4,10 +4,6 @@
       "daily_30": {
         "days": [
           {
-            "day": "2026-11-22",
-            "downloads": 48
-          },
-          {
             "day": "2026-11-23",
             "downloads": 35
           },
@@ -122,29 +118,33 @@
           {
             "day": "2026-12-21",
             "downloads": 40
+          },
+          {
+            "day": "2026-12-22",
+            "downloads": 50
           }
         ],
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "declared_npm_name": "deepseek-servant",
       "last_day": {
-        "downloads": 40,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-21",
+        "downloads": 50,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-22",
         "status": "ok"
       },
       "last_month": {
-        "downloads": 2306,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "downloads": 2308,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "last_week": {
-        "downloads": 400,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-15",
+        "downloads": 407,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-16",
         "status": "ok"
       },
       "latest_published_version": "0.6.0",
@@ -159,19 +159,15 @@
       "status": "ok",
       "timeliness": {
         "expected_complete_utc_day": "2026-12-22",
-        "lag_complete_days": 1,
+        "lag_complete_days": 0,
         "last_day_matches_daily_30": true,
         "last_week_end_matches": true,
-        "returned_utc_day": "2026-12-21"
+        "returned_utc_day": "2026-12-22"
       }
     },
     "deepseek-servant-scoped": {
       "daily_30": {
         "days": [
-          {
-            "day": "2026-11-22",
-            "downloads": 5
-          },
           {
             "day": "2026-11-23",
             "downloads": 11
@@ -287,29 +283,33 @@
           {
             "day": "2026-12-21",
             "downloads": 9
+          },
+          {
+            "day": "2026-12-22",
+            "downloads": 15
           }
         ],
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "declared_npm_name": "deepseek-servant",
       "last_day": {
-        "downloads": 9,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-21",
+        "downloads": 15,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-22",
         "status": "ok"
       },
       "last_month": {
-        "downloads": 934,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "downloads": 944,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "last_week": {
-        "downloads": 99,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-15",
+        "downloads": 103,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-16",
         "status": "ok"
       },
       "latest_published_version": "0.6.0",
@@ -325,19 +325,15 @@
       "status": "ok",
       "timeliness": {
         "expected_complete_utc_day": "2026-12-22",
-        "lag_complete_days": 1,
+        "lag_complete_days": 0,
         "last_day_matches_daily_30": true,
         "last_week_end_matches": true,
-        "returned_utc_day": "2026-12-21"
+        "returned_utc_day": "2026-12-22"
       }
     },
     "dsh-codex-native": {
       "daily_30": {
         "days": [
-          {
-            "day": "2026-11-22",
-            "downloads": 43
-          },
           {
             "day": "2026-11-23",
             "downloads": 29
@@ -453,29 +449,33 @@
           {
             "day": "2026-12-21",
             "downloads": 33
+          },
+          {
+            "day": "2026-12-22",
+            "downloads": 27
           }
         ],
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "declared_npm_name": "@tests4gptplay/dsh-codex-native",
       "last_day": {
-        "downloads": 33,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-21",
+        "downloads": 27,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-22",
         "status": "ok"
       },
       "last_month": {
-        "downloads": 998,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "downloads": 982,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "last_week": {
-        "downloads": 259,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-15",
+        "downloads": 249,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-16",
         "status": "ok"
       },
       "latest_published_version": "0.2.5",
@@ -490,19 +490,15 @@
       "status": "ok",
       "timeliness": {
         "expected_complete_utc_day": "2026-12-22",
-        "lag_complete_days": 1,
+        "lag_complete_days": 0,
         "last_day_matches_daily_30": true,
         "last_week_end_matches": true,
-        "returned_utc_day": "2026-12-21"
+        "returned_utc_day": "2026-12-22"
       }
     },
     "dsh-codex-native-unscoped": {
       "daily_30": {
         "days": [
-          {
-            "day": "2026-11-22",
-            "downloads": 8
-          },
           {
             "day": "2026-11-23",
             "downloads": 5
@@ -618,29 +614,33 @@
           {
             "day": "2026-12-21",
             "downloads": 6
+          },
+          {
+            "day": "2026-12-22",
+            "downloads": 11
           }
         ],
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "declared_npm_name": "@tests4gptplay/dsh-codex-native",
       "last_day": {
-        "downloads": 6,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-21",
+        "downloads": 11,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-22",
         "status": "ok"
       },
       "last_month": {
-        "downloads": 262,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "downloads": 265,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "last_week": {
-        "downloads": 71,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-15",
+        "downloads": 75,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-16",
         "status": "ok"
       },
       "latest_published_version": "0.2.5",
@@ -656,19 +656,15 @@
       "status": "ok",
       "timeliness": {
         "expected_complete_utc_day": "2026-12-22",
-        "lag_complete_days": 1,
+        "lag_complete_days": 0,
         "last_day_matches_daily_30": true,
         "last_week_end_matches": true,
-        "returned_utc_day": "2026-12-21"
+        "returned_utc_day": "2026-12-22"
       }
     },
     "dsh-compaction-selector": {
       "daily_30": {
         "days": [
-          {
-            "day": "2026-11-22",
-            "downloads": 37
-          },
           {
             "day": "2026-11-23",
             "downloads": 24
@@ -784,29 +780,33 @@
           {
             "day": "2026-12-21",
             "downloads": 19
+          },
+          {
+            "day": "2026-12-22",
+            "downloads": 15
           }
         ],
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "declared_npm_name": "@tests4gptplay/dsh-compaction-selector",
       "last_day": {
-        "downloads": 19,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-21",
+        "downloads": 15,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-22",
         "status": "ok"
       },
       "last_month": {
-        "downloads": 518,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "downloads": 496,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "last_week": {
-        "downloads": 123,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-15",
+        "downloads": 128,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-16",
         "status": "ok"
       },
       "latest_published_version": "1.0.7",
@@ -821,19 +821,15 @@
       "status": "ok",
       "timeliness": {
         "expected_complete_utc_day": "2026-12-22",
-        "lag_complete_days": 1,
+        "lag_complete_days": 0,
         "last_day_matches_daily_30": true,
         "last_week_end_matches": true,
-        "returned_utc_day": "2026-12-21"
+        "returned_utc_day": "2026-12-22"
       }
     },
     "dsh-dot-mcp": {
       "daily_30": {
         "days": [
-          {
-            "day": "2026-11-22",
-            "downloads": 67
-          },
           {
             "day": "2026-11-23",
             "downloads": 42
@@ -949,29 +945,33 @@
           {
             "day": "2026-12-21",
             "downloads": 31
+          },
+          {
+            "day": "2026-12-22",
+            "downloads": 27
           }
         ],
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "declared_npm_name": "dsh-dot-mcp",
       "last_day": {
-        "downloads": 31,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-21",
+        "downloads": 27,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-22",
         "status": "ok"
       },
       "last_month": {
-        "downloads": 1235,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "downloads": 1195,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "last_week": {
-        "downloads": 448,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-15",
+        "downloads": 421,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-16",
         "status": "ok"
       },
       "latest_published_version": "1.0.6",
@@ -987,19 +987,15 @@
       "status": "ok",
       "timeliness": {
         "expected_complete_utc_day": "2026-12-22",
-        "lag_complete_days": 1,
+        "lag_complete_days": 0,
         "last_day_matches_daily_30": true,
         "last_week_end_matches": true,
-        "returned_utc_day": "2026-12-21"
+        "returned_utc_day": "2026-12-22"
       }
     },
     "dsh-dots": {
       "daily_30": {
         "days": [
-          {
-            "day": "2026-11-22",
-            "downloads": 43
-          },
           {
             "day": "2026-11-23",
             "downloads": 30
@@ -1115,29 +1111,33 @@
           {
             "day": "2026-12-21",
             "downloads": 39
+          },
+          {
+            "day": "2026-12-22",
+            "downloads": 22
           }
         ],
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "declared_npm_name": "dsh-dots",
       "last_day": {
-        "downloads": 39,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-21",
+        "downloads": 22,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-22",
         "status": "ok"
       },
       "last_month": {
-        "downloads": 1166,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "downloads": 1145,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "last_week": {
-        "downloads": 348,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-15",
+        "downloads": 279,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-16",
         "status": "ok"
       },
       "latest_published_version": "1.0.14",
@@ -1152,19 +1152,15 @@
       "status": "ok",
       "timeliness": {
         "expected_complete_utc_day": "2026-12-22",
-        "lag_complete_days": 1,
+        "lag_complete_days": 0,
         "last_day_matches_daily_30": true,
         "last_week_end_matches": true,
-        "returned_utc_day": "2026-12-21"
+        "returned_utc_day": "2026-12-22"
       }
     },
     "dsh-kujira-persona": {
       "daily_30": {
         "days": [
-          {
-            "day": "2026-11-22",
-            "downloads": 149
-          },
           {
             "day": "2026-11-23",
             "downloads": 29
@@ -1280,29 +1276,33 @@
           {
             "day": "2026-12-21",
             "downloads": 21
+          },
+          {
+            "day": "2026-12-22",
+            "downloads": 22
           }
         ],
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "declared_npm_name": "@tests4gptplay/dsh-kujira-persona",
       "last_day": {
-        "downloads": 21,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-21",
+        "downloads": 22,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-22",
         "status": "ok"
       },
       "last_month": {
-        "downloads": 960,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "downloads": 833,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "last_week": {
-        "downloads": 316,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-15",
+        "downloads": 313,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-16",
         "status": "ok"
       },
       "latest_published_version": "2.4.6",
@@ -1317,19 +1317,15 @@
       "status": "ok",
       "timeliness": {
         "expected_complete_utc_day": "2026-12-22",
-        "lag_complete_days": 1,
+        "lag_complete_days": 0,
         "last_day_matches_daily_30": true,
         "last_week_end_matches": true,
-        "returned_utc_day": "2026-12-21"
+        "returned_utc_day": "2026-12-22"
       }
     },
     "dsh-kujira-persona-unscoped": {
       "daily_30": {
         "days": [
-          {
-            "day": "2026-11-22",
-            "downloads": 255
-          },
           {
             "day": "2026-11-23",
             "downloads": 53
@@ -1445,29 +1441,33 @@
           {
             "day": "2026-12-21",
             "downloads": 43
+          },
+          {
+            "day": "2026-12-22",
+            "downloads": 38
           }
         ],
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "declared_npm_name": "dsh-kujira-persona",
       "last_day": {
-        "downloads": 43,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-21",
+        "downloads": 38,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-22",
         "status": "ok"
       },
       "last_month": {
-        "downloads": 1579,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "downloads": 1362,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "last_week": {
         "downloads": 504,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-15",
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-16",
         "status": "ok"
       },
       "latest_published_version": "2.4.6",
@@ -1483,19 +1483,15 @@
       "status": "ok",
       "timeliness": {
         "expected_complete_utc_day": "2026-12-22",
-        "lag_complete_days": 1,
+        "lag_complete_days": 0,
         "last_day_matches_daily_30": true,
         "last_week_end_matches": true,
-        "returned_utc_day": "2026-12-21"
+        "returned_utc_day": "2026-12-22"
       }
     },
     "dsh-video-vision": {
       "daily_30": {
         "days": [
-          {
-            "day": "2026-11-22",
-            "downloads": 61
-          },
           {
             "day": "2026-11-23",
             "downloads": 47
@@ -1611,29 +1607,33 @@
           {
             "day": "2026-12-21",
             "downloads": 42
+          },
+          {
+            "day": "2026-12-22",
+            "downloads": 43
           }
         ],
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "declared_npm_name": "@tests4gptplay/dsh-video-vision",
       "last_day": {
-        "downloads": 42,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-21",
+        "downloads": 43,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-22",
         "status": "ok"
       },
       "last_month": {
-        "downloads": 1233,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-11-22",
+        "downloads": 1215,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-11-23",
         "status": "ok"
       },
       "last_week": {
-        "downloads": 326,
-        "end_utc": "2026-12-21",
-        "start_utc": "2026-12-15",
+        "downloads": 316,
+        "end_utc": "2026-12-22",
+        "start_utc": "2026-12-16",
         "status": "ok"
       },
       "latest_published_version": "0.10.2",
@@ -1648,10 +1648,10 @@
       "status": "ok",
       "timeliness": {
         "expected_complete_utc_day": "2026-12-22",
-        "lag_complete_days": 1,
+        "lag_complete_days": 0,
         "last_day_matches_daily_30": true,
         "last_week_end_matches": true,
-        "returned_utc_day": "2026-12-21"
+        "returned_utc_day": "2026-12-22"
       }
     }
   },
@@ -1663,7 +1663,7 @@
     "Tests4gptplay/dsh-video-vision",
     "Tests4gptplay/dsh-dots"
   ],
-  "sampled_at_utc": "2026-12-23T10:28:22+00:00",
+  "sampled_at_utc": "2026-12-23T13:28:49+00:00",
   "schema_version": 1,
   "source": "npm official registry and downloads API; GitHub public package.json"
 }
